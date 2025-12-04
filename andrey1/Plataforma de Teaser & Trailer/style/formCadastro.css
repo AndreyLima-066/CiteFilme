@@ -1,0 +1,105 @@
+@charset "UTF-8";
+
+.logo {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 10px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 450px;
+    background-color: #fff;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    padding: 25px 30px;
+    border-radius: 10px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    top: 40px;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--cor-primaria, #333);
+}
+
+.login-form label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.login-form input,
+.login-form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.login-form input:focus,
+.login-form select:focus {
+    outline: none;
+    border-color: var(--cor-primaria, #4a90e2);
+    box-shadow: 0 0 4px var(--cor-primaria, #4a90e2);
+}
+
+.login-form input[type="submit"] {
+    background-color: var(--cor-primaria, #4a90e2);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: var(--cor-secundaria, #1f4e79);
+}
+
+.rodape-form {
+    font-size: 13px;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    color: var(--cor-primaria, #4a90e2);
+    transition: 0.3s;
+}
+
+.rodape-form:hover {
+    color: white;
+    background-color: var(--cor-primaria, #4a90e2);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.rodape {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 60px;
+    color: #555;
+}
+
+@media (max-width: 480px) {
+    .login-form {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .login-form h2 {
+        font-size: 18px;
+    }
+
+    .login-form label {
+        font-size: 13px;
+    }
+}

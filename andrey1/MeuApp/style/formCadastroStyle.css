@@ -1,0 +1,49 @@
+@charset "UTF-8";
+
+.form-index {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px;
+    width: 300px;
+    position: absolute;
+    top: 95%;
+    left: 49%;
+    transform: translate( -50%, -50%);
+    
+}
+
+.form-index input {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid gold;
+
+}
+
+:root {
+    --cor-primaria: olive;
+    --cor-segundaria: maroon;
+    --cor-terciaria: black;
+    --cor-aux: orange;
+
+
+}
+
+.form-index input[type="submit"] {
+    background-color: var(--cor-primaria);
+    cursor: pointer;
+    border: var(--cor-aux);
+    color: white;
+    transition: 0.3s;
+    font-size: bold;
+
+}
+
+.form-index input[type="submit"]:hover {
+    background-color: var(--cor-segundaria);
+}
+
+.rodape {
+    background-color: var(--cor-aux);
+
+}

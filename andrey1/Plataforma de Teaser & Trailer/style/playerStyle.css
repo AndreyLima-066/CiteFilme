@@ -1,0 +1,132 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+:root{
+    --cor-background: #01030d ;
+    --cor-primaria: #8DA9C4;
+    --cor-secundaria:#0B2545;
+    --cor-terciaria:#13315C;
+    --cor-texto1: #000000;
+    --cor-texto2:#134074;
+    --padding-padrao: 15px;
+    --raio-borda: 8px;
+}
+
+body{
+    margin: 0;
+    background-color: var(--cor-background);
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    color: var(--cor-texto1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--padding-padrao) 30px;
+    background-color: var(--cor-primaria);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo h1 {
+    color: var(--cor-texto2);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: var(--cor-texto1);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: var(--cor-texto2);
+}
+
+/* Container centralizado para o player */
+.player-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 20px;
+    flex: 1;
+}
+
+.player-container h2 {
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Vídeo responsivo */
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--raio-borda);
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.rodape {
+    background-color: var(--cor-primaria);
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    color: var(--cor-texto1);
+}
+
+/* Seção de informações do filme */
+.info-filme {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: var(--raio-borda);
+    color: var(--cor-background);
+}
+
+.info-filme h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.info-filme p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.detalhes-filme {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.detalhes-filme p {
+    margin: 5px 0;
+}

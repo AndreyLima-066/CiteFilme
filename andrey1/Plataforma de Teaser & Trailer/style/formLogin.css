@@ -1,0 +1,48 @@
+  @charset "UTF-8";
+
+.logo{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 10px;
+
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px;
+    width: 300px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-bottom: 50px;
+}
+
+.login-form input{
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-form input[type="submit"] {
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: var(--cor-secundaria);
+}
+
+.rodape-form{
+    font-size: 13px;
+    transition: 0.3s;
+}
+.rodape-form:hover{
+    background-color: var(--cor-primaria);
+}
